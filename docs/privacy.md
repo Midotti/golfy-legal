@@ -72,7 +72,7 @@ Golfy s'appuie sur les prestataires techniques suivants, qui peuvent traiter tes
 
 | Prestataire                           | Rôle                                                                                    | Pays                   | Données traitées                       |
 | ------------------------------------- | --------------------------------------------------------------------------------------- | ---------------------- | --------------------------------------- |
-| **Supabase Inc.**                     | Hébergement base de données, authentification, stockage de fichiers, fonctions back-end | Singapour / États-Unis | Toutes les données de compte et de jeu, y compris les positions de coups |
+| **Supabase Inc.**                     | Hébergement base de données, authentification, stockage de fichiers, fonctions back-end | Irlande (Union européenne) | Toutes les données de compte et de jeu, y compris les positions de coups |
 | **Sentry (Functional Software Inc.)** | Collecte de rapports de crash et de diagnostics techniques (reproductions d'écran masquées : versions antérieures à la 1.2 uniquement) | Allemagne / États-Unis | Données techniques, journaux d'erreurs |
 | **Apple Inc.**                        | Distribution App Store, notifications push (APNs), fonds de carte Plans sur iPhone      | États-Unis             | Identifiant de notification ; coordonnées de la zone de carte affichée |
 | **Google LLC**                        | Distribution Google Play, fonds de carte Google Maps sur Android, acheminement des notifications Android (Firebase Cloud Messaging) | États-Unis | Identifiant de notification ; coordonnées de la zone de carte affichée |
@@ -83,7 +83,7 @@ Ces prestataires sont contractuellement tenus de respecter la confidentialité d
 
 ### Transferts hors Maroc / hors Union européenne
 
-Certaines de tes données sont stockées ou traitées en dehors du Maroc et de l'Union européenne, notamment aux États-Unis. Ces transferts sont encadrés par des clauses contractuelles types ou des décisions d'adéquation conformément aux exigences applicables (RGPD pour les utilisateurs européens, loi 09-08 pour les utilisateurs marocains).
+Tes données de compte et de jeu, y compris les positions de coups, sont hébergées dans l'Union européenne (Irlande). Seuls certains prestataires techniques (diagnostic, notifications, cartes, mises à jour) traitent des données aux États-Unis ou au Royaume-Uni. Ces transferts sont encadrés par des clauses contractuelles types ou des décisions d'adéquation conformément aux exigences applicables (RGPD pour les utilisateurs européens, loi 09-08 pour les utilisateurs marocains).
 
 ---
 
